@@ -1,0 +1,6 @@
+{
+  "name": "Education Empire",
+  "description": "3D educational tycoon simulator with real-time 1:1 clock, offline simulation, campus construction, academics, economy, research, weather, and global expansion.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

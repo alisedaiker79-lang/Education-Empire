@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Education Empire</string>
+    <string name="app_subtitle">Tycoon Educativo 3D</string>
+    <string name="new_game">Nueva partida</string>
+    <string name="continue_game">Continuar partida</string>
+    <string name="reset_progress">RESTABLECER PROGRESO</string>
+    <string name="tab_campus">Campus 3D</string>
+    <string name="tab_build">Construir</string>
+    <string name="tab_academic">Académico</string>
+    <string name="tab_management">Gestión</string>
+    <string name="tab_settings">Ajustes</string>
+    <string name="offline_report_title">Informe de ausencia</string>
+</resources>
